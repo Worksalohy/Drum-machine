@@ -1,0 +1,3 @@
+# Drum machine
+This app is one of the 5 free code camp projects for having a certificate. 
+It is responsive and provide a audio clip of drum for each button clicked...

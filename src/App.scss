@@ -1,0 +1,208 @@
+@mixin center-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main {
+    @include center-display();
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(56, 19, 19);
+}
+
+#drum-machine {
+    @include center-display();
+    gap: 20px;
+    width: 50%;
+    height: auto;
+}
+
+#display {
+    @include center-display();
+    width: 215px;
+    height: 40px;
+    background-color: rgb(27, 6, 6);
+    color: rgb(54, 91, 92);
+    border-radius: 10px;
+}
+
+#button-container {
+    width: 55%;
+    height: 300px;
+}
+
+#control-container {
+    width: 50%;
+    @include center-display();
+    flex-direction: column;
+    gap: 40px;
+}
+
+.drum-pad {
+    background-color: rgb(54, 91, 92);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: azure;
+    margin: 5px;
+    width: 90px;
+    height: 88px;
+}
+
+.pannel {
+    @include center-display();
+    gap: 76px;
+}
+
+.pannel-content {
+    @include center-display();
+    flex-direction: column;
+    align-items: start;
+}
+
+.button-one {
+    background-color: rgb(54, 91, 92);
+}
+
+button {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: azure;
+}
+
+div {
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(54, 91, 92);
+}
+
+@media screen and (max-width: 1200px) {
+    #drum-machine {
+        width: 70%;
+    }
+
+    #button-container {
+        width: 50%;
+        height: auto;
+    }
+
+    #all-butt {
+        width: 300px;
+        height: auto;
+    }
+
+    #control-container {
+        width: 50%;
+        gap: 30px;
+    }
+
+    .drum-pad {
+        width: 90px;
+        height: 82px;
+        margin: 4px;
+    }   
+}
+
+@media screen and (max-width: 1000px) {
+    #drum-machine {
+        width: 80%;
+    }
+
+    #button-container {
+        width: 47%;
+    }
+
+    #all-butt {
+        width: 280px;
+    }
+
+    #control-container {
+        width: 53%;
+    }
+
+    .drum-pad {
+        width: 80px;
+        height: 72px;
+    }   
+}
+
+@media screen and (max-width: 730px) {
+    #drum-machine {
+        width: 90%;
+    }
+
+    #button-container {
+        width: 45%;
+    }
+
+    #all-butt {
+        width: auto;
+    }
+
+    #control-container {
+        width: 50%;
+    }
+
+    .drum-pad {
+        width: 70px;
+        height: 62px;
+    }   
+}
+
+@media screen and (max-width: 580px) {
+    #drum-machine {
+        width: 100%;
+    }
+
+    #button-container {
+        width: 45%;
+    }
+
+    #control-container {
+        width: 50%;
+        gap: 20px;
+    }
+
+    .drum-pad {
+        width: 60px;
+        height: 54px;
+        margin: 3px;
+        font-size: 1rem;
+    }   
+}
+
+@media screen and (max-width: 450px) {
+    #drum-machine {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    #display {
+        width: 168px;
+        font-size: 0.9rem;
+    }
+
+    #button-container {
+        width: 48%;
+    }
+
+    #control-container {
+        width: 48%;
+        gap: 10px;
+        align-items: start;
+        padding: 3px;
+    }
+
+    .drum-pad {
+        width: 50px;
+        height: 46px;
+        margin: 3px;
+        font-size: 0.9rem;
+    }  
+
+    .pannel {
+        gap: 45px;
+    }
+    
+    button {
+        font-size: 0.9rem;
+    }
+}
